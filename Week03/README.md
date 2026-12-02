@@ -41,7 +41,7 @@ Techy Techy Solutions is planning to deploy its first Linux server. As the Junio
 |---|---|
 | Hostname | server01 |
 | User | remillion (sudo) |
-| IP Address | **[10.0.2.15/24]** (DHCP) |
+| IP Address | 10.0.2.15/24 (DHCP) |
 | Partition Scheme | GPT with LVM |
 | File System | ext4 |
 | Disk Size | 40 GB |
@@ -71,14 +71,11 @@ Full comparison: [BIOS_vs_UEFI](BIOS_vs_UEFI.pdf)
 ## Boot Process Flowchart
 ![Ubuntu Boot Process Flowchart](diagrams/BootProcessFlowchart.png)
 
-## Challenges Encountered
-- **[Write the actual problem you encountered, and how you solved it]**
-- **[Write the actual problem you encountered, and how you solved it]**
 
 ## Reflection
 This project taught me that installing a server is not about clicking Next until the installation finishes. Before this activity I thought that installing Ubuntu Server was the same as installing Windows on a personal computer. While working on the server for Techy Techy Solutions I realized that every screen in the installer is a decision that affects how the server will work in the future. I learned how to set up a virtual machine, configure the hostname, user account, disk partition and SSH, and how to verify that the server is really working.
 
-For me the challenging part was using Ubuntu Server without a GUI. At first the command line felt harder than a graphical interface, but I realized that it is lighter, faster and easier to manage remotely through SSH. Running commands like hostname, ip addr, ping and systemctl status ssh taught me to check if a server is working instead of just assuming that it is. **[Add one or two sentences about the actual challenge you faced during your installation and how you solved it.]** Researching BIOS and UEFI was also difficult because I had to understand what happens before the operating system even loads, from the firmware, to GRUB, to the Linux kernel and systemd.
+For me the challenging part was using Ubuntu Server without a GUI. At first the command line felt harder than a graphical interface, but I realized that it is lighter, faster and easier to manage remotely through SSH. Running commands like hostname, ip addr, ping and systemctl status ssh taught me to check if a server is working instead of just assuming that it is. Researching BIOS and UEFI was also difficult because I had to understand what happens before the operating system even loads, from the firmware, to GRUB, to the Linux kernel and systemd.
 
 Documentation is important because a server is not only used by the person who installed it. If the installation is not documented, the next administrator will have to guess the hostname, the IP address and how the disk was partitioned, which wastes time and can cause mistakes. Comparing Windows Server, Ubuntu Server and Rocky Linux also showed me that there is no single best operating system. The right choice depends on the budget, the services the company needs and the skills of the IT team.
 
